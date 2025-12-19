@@ -1,0 +1,19 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY Yor0 IS
+	PORT(
+	Y: IN std_logic_vector(3 downto 0);
+	OPa: IN std_logic;
+	Yor0: OUT std_logic_vector(3 downto 0)
+	);
+END Yor0;
+
+ARCHITECTURE LogicFunction OF Yor0 IS
+BEGIN
+  Yor0(0) <= Y(0) AND (NOT OPa);
+  Yor0(1) <= Y(1) AND (NOT OPa);
+  Yor0(2) <= Y(2) AND (NOT OPa);
+  Yor0(3) <= Y(3) AND (NOT OPa);
+  
+END LogicFunction;

@@ -1,0 +1,644 @@
+Analysis & Synthesis report for TLAB3
+Fri Dec 19 00:45:12 2025
+Quartus Prime Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. General Register Statistics
+  9. Inverted Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Parameter Settings for User Entity Instance: CLKDIV:u1_clkdiv
+ 12. Parameter Settings for User Entity Instance: bin2dec:u1_bin2dec
+ 13. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U10_FFD"
+ 14. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U9_FFD"
+ 15. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U8_FFD"
+ 16. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U7_FFD"
+ 17. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U6_FFD"
+ 18. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U5_FFD"
+ 19. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U4_FFD"
+ 20. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U3_FFD"
+ 21. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U2_FFD"
+ 22. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U1_FFD"
+ 23. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U0_FFD"
+ 24. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|Adder:u1_adder|AU_Module:U1_AU_Module"
+ 25. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:opau_FFD"
+ 26. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:reset_FFD"
+ 27. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:enable_FFD"
+ 28. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff2"
+ 29. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff1"
+ 30. Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff0"
+ 31. Post-Synthesis Netlist Statistics for Top Partition
+ 32. Elapsed Time Per Partition
+ 33. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                     ;
++------------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Fri Dec 19 00:45:12 2025       ;
+; Quartus Prime Version              ; 20.1.1 Build 720 11/11/2020 SJ Lite Edition ;
+; Revision Name                      ; TLAB3                                       ;
+; Top-level Entity Name              ; TLAB3                                       ;
+; Family                             ; MAX 10                                      ;
+; Total logic elements               ; 208                                         ;
+;     Total combinational functions  ; 208                                         ;
+;     Dedicated logic registers      ; 50                                          ;
+; Total registers                    ; 50                                          ;
+; Total pins                         ; 53                                          ;
+; Total virtual pins                 ; 0                                           ;
+; Total memory bits                  ; 0                                           ;
+; Embedded Multiplier 9-bit elements ; 0                                           ;
+; Total PLLs                         ; 0                                           ;
+; UFM blocks                         ; 0                                           ;
+; ADC blocks                         ; 0                                           ;
++------------------------------------+---------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; 10M50DAF484C6GES   ;                    ;
+; Top-level entity name                                            ; TLAB3              ; TLAB3              ;
+; Family name                                                      ; MAX 10             ; Cyclone V          ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 22          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 16          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processors 2-16        ;   0.0%      ;
++----------------------------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                           ;
++----------------------------------+-----------------+-----------------------+-------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type             ; File Name with Absolute Path              ; Library ;
++----------------------------------+-----------------+-----------------------+-------------------------------------------+---------+
+; TLAB3.vhd                        ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/TLAB3.vhd       ;         ;
+; ROM.vhd                          ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/ROM.vhd         ;         ;
+; AU_Module.vhd                    ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/AU_Module.vhd   ;         ;
+; FFD.vhd                          ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/FFD.vhd         ;         ;
+; REG.vhd                          ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/REG.vhd         ;         ;
+; MUX.vhd                          ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/MUX.vhd         ;         ;
+; Control.vhd                      ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/Control.vhd     ;         ;
+; Calculator.vhd                   ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/Calculator.vhd  ;         ;
+; CLKDIV.vhd                       ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/CLKDIV.vhd      ;         ;
+; Control_ROM.vhd                  ; yes             ; User VHDL File        ; /home/falmeida/ISEL/TLAB3/Control_ROM.vhd ;         ;
+; MultipleSum.vhd                  ; yes             ; Auto-Found VHDL File  ; /home/falmeida/ISEL/TLAB3/MultipleSum.vhd ;         ;
+; Adder.vhd                        ; yes             ; Auto-Found VHDL File  ; /home/falmeida/ISEL/TLAB3/Adder.vhd       ;         ;
+; bin2dec.vhd                      ; yes             ; Auto-Found VHDL File  ; /home/falmeida/ISEL/TLAB3/bin2dec.vhd     ;         ;
+; int7seg.vhd                      ; yes             ; Auto-Found VHDL File  ; /home/falmeida/ISEL/TLAB3/int7seg.vhd     ;         ;
++----------------------------------+-----------------+-----------------------+-------------------------------------------+---------+
+
+
++----------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary              ;
++---------------------------------------------+------------+
+; Resource                                    ; Usage      ;
++---------------------------------------------+------------+
+; Estimated Total logic elements              ; 208        ;
+;                                             ;            ;
+; Total combinational functions               ; 208        ;
+; Logic element usage by number of LUT inputs ;            ;
+;     -- 4 input functions                    ; 127        ;
+;     -- 3 input functions                    ; 40         ;
+;     -- <=2 input functions                  ; 41         ;
+;                                             ;            ;
+; Logic elements by mode                      ;            ;
+;     -- normal mode                          ; 177        ;
+;     -- arithmetic mode                      ; 31         ;
+;                                             ;            ;
+; Total registers                             ; 50         ;
+;     -- Dedicated logic registers            ; 50         ;
+;     -- I/O registers                        ; 0          ;
+;                                             ;            ;
+; I/O pins                                    ; 53         ;
+;                                             ;            ;
+; Embedded Multiplier 9-bit elements          ; 0          ;
+;                                             ;            ;
+; Maximum fan-out node                        ; MCLK~input ;
+; Maximum fan-out                             ; 33         ;
+; Total fan-out                               ; 920        ;
+; Average fan-out                             ; 2.53       ;
++---------------------------------------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                                                                          ;
++---------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+--------------------------------------------------------------------------------------------------+---------------+--------------+
+; Compilation Hierarchy Node            ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; UFM Blocks ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; ADC blocks ; Full Hierarchy Name                                                                              ; Entity Name   ; Library Name ;
++---------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+--------------------------------------------------------------------------------------------------+---------------+--------------+
+; |TLAB3                                ; 208 (0)             ; 50 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 53   ; 0            ; 0          ; |TLAB3                                                                                           ; TLAB3         ; work         ;
+;    |CLKDIV:u1_clkdiv|                 ; 56 (56)             ; 33 (33)                   ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|CLKDIV:u1_clkdiv                                                                          ; CLKDIV        ; work         ;
+;    |MultipleSum:u1_multipleSum|       ; 83 (0)              ; 17 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum                                                                ; MultipleSum   ; work         ;
+;       |Calculator:u1_calculator|      ; 74 (0)              ; 11 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator                                       ; Calculator    ; work         ;
+;          |Adder:u1_adder|             ; 18 (0)              ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|Adder:u1_adder                        ; Adder         ; work         ;
+;             |AU_Module:U1_AU_Module|  ; 18 (18)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|Adder:u1_adder|AU_Module:U1_AU_Module ; AU_Module     ; work         ;
+;          |MUX:u1_mux|                 ; 10 (10)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|MUX:u1_mux                            ; MUX           ; work         ;
+;          |REG:u1_reg|                 ; 1 (0)               ; 11 (0)                    ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg                            ; REG           ; work         ;
+;             |FFD:U0_FFD|              ; 1 (1)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U0_FFD                 ; FFD           ; work         ;
+;             |FFD:U10_FFD|             ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U10_FFD                ; FFD           ; work         ;
+;             |FFD:U1_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U1_FFD                 ; FFD           ; work         ;
+;             |FFD:U2_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U2_FFD                 ; FFD           ; work         ;
+;             |FFD:U3_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U3_FFD                 ; FFD           ; work         ;
+;             |FFD:U4_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U4_FFD                 ; FFD           ; work         ;
+;             |FFD:U5_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U5_FFD                 ; FFD           ; work         ;
+;             |FFD:U6_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U6_FFD                 ; FFD           ; work         ;
+;             |FFD:U7_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U7_FFD                 ; FFD           ; work         ;
+;             |FFD:U8_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U8_FFD                 ; FFD           ; work         ;
+;             |FFD:U9_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U9_FFD                 ; FFD           ; work         ;
+;          |ax_plus_b_ROM:u1_rom|       ; 45 (45)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Calculator:u1_calculator|ax_plus_b_ROM:u1_rom                  ; ax_plus_b_ROM ; work         ;
+;       |Control:u1_control|            ; 9 (0)               ; 6 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control                                             ; Control       ; work         ;
+;          |Control_ROM:u1_Control_ROM| ; 9 (9)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|Control_ROM:u1_Control_ROM                  ; Control_ROM   ; work         ;
+;          |FFD:enable_FFD|             ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:enable_FFD                              ; FFD           ; work         ;
+;          |FFD:opau_FFD|               ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:opau_FFD                                ; FFD           ; work         ;
+;          |FFD:reset_FFD|              ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:reset_FFD                               ; FFD           ; work         ;
+;          |FFD:u_state_ff0|            ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff0                             ; FFD           ; work         ;
+;          |FFD:u_state_ff1|            ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff1                             ; FFD           ; work         ;
+;          |FFD:u_state_ff2|            ; 0 (0)               ; 1 (1)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff2                             ; FFD           ; work         ;
+;    |bin2dec:u1_bin2dec|               ; 48 (48)             ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|bin2dec:u1_bin2dec                                                                        ; bin2dec       ; work         ;
+;    |int7seg:u1_seg0|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|int7seg:u1_seg0                                                                           ; int7seg       ; work         ;
+;    |int7seg:u2_seg1|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|int7seg:u2_seg1                                                                           ; int7seg       ; work         ;
+;    |int7seg:u3_seg2|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0          ; 0            ; 0       ; 0         ; 0    ; 0            ; 0          ; |TLAB3|int7seg:u3_seg2                                                                           ; int7seg       ; work         ;
++---------------------------------------+---------------------+---------------------------+-------------+------------+--------------+---------+-----------+------+--------------+------------+--------------------------------------------------------------------------------------------------+---------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 50    ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 17    ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 10    ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++--------------------------------------------------+
+; Inverted Register Statistics                     ;
++----------------------------------------+---------+
+; Inverted Register                      ; Fan out ;
++----------------------------------------+---------+
+; CLKDIV:u1_clkdiv|count[0]              ; 2       ;
+; Total number of inverted registers = 1 ;         ;
++----------------------------------------+---------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                       ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                             ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------------------------+
+; 4:1                ; 2 bits    ; 4 LEs         ; 4 LEs                ; 0 LEs                  ; Yes        ; |TLAB3|MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff0|Q ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+------------------------------------------------------------------------+
+
+
++---------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: CLKDIV:u1_clkdiv ;
++----------------+----------+-----------------------------------+
+; Parameter Name ; Value    ; Type                              ;
++----------------+----------+-----------------------------------+
+; div            ; 50000000 ; Signed Integer                    ;
++----------------+----------+-----------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: bin2dec:u1_bin2dec ;
++----------------+-------+----------------------------------------+
+; Parameter Name ; Value ; Type                                   ;
++----------------+-------+----------------------------------------+
+; n              ; 10    ; Signed Integer                         ;
+; ndigits        ; 3     ; Signed Integer                         ;
++----------------+-------+----------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U10_FFD" ;
++------+-------+----------+------------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                      ;
++------+-------+----------+------------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                 ;
++------+-------+----------+------------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U9_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U8_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U7_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U6_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U5_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U4_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U3_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U2_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U1_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg|FFD:U0_FFD" ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                                     ;
++------+-------+----------+-----------------------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                                ;
++------+-------+----------+-----------------------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Calculator:u1_calculator|Adder:u1_adder|AU_Module:U1_AU_Module" ;
++------+--------+----------+--------------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                                    ;
++------+--------+----------+--------------------------------------------------------------------------------------------+
+; cbi  ; Input  ; Info     ; Stuck at GND                                                                               ;
+; opau ; Input  ; Info     ; Stuck at GND                                                                               ;
+; cbo  ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed.        ;
++------+--------+----------+--------------------------------------------------------------------------------------------+
+
+
++----------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:opau_FFD" ;
++------+-------+----------+--------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                      ;
++------+-------+----------+--------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                 ;
+; en   ; Input ; Info     ; Stuck at VCC                                                 ;
++------+-------+----------+--------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:reset_FFD" ;
++------+-------+----------+---------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                       ;
++------+-------+----------+---------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                  ;
+; en   ; Input ; Info     ; Stuck at VCC                                                  ;
++------+-------+----------+---------------------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:enable_FFD" ;
++------+-------+----------+----------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                        ;
++------+-------+----------+----------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                   ;
+; en   ; Input ; Info     ; Stuck at VCC                                                   ;
++------+-------+----------+----------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff2" ;
++------+-------+----------+-----------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                         ;
++------+-------+----------+-----------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                    ;
+; en   ; Input ; Info     ; Stuck at VCC                                                    ;
++------+-------+----------+-----------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff1" ;
++------+-------+----------+-----------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                         ;
++------+-------+----------+-----------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                    ;
+; en   ; Input ; Info     ; Stuck at VCC                                                    ;
++------+-------+----------+-----------------------------------------------------------------+
+
+
++-------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff0" ;
++------+-------+----------+-----------------------------------------------------------------+
+; Port ; Type  ; Severity ; Details                                                         ;
++------+-------+----------+-----------------------------------------------------------------+
+; set  ; Input ; Info     ; Stuck at GND                                                    ;
+; en   ; Input ; Info     ; Stuck at VCC                                                    ;
++------+-------+----------+-----------------------------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 53                          ;
+; cycloneiii_ff         ; 50                          ;
+;     CLR               ; 7                           ;
+;     ENA CLR           ; 10                          ;
+;     plain             ; 33                          ;
+; cycloneiii_lcell_comb ; 214                         ;
+;     arith             ; 31                          ;
+;         2 data inputs ; 31                          ;
+;     normal            ; 183                         ;
+;         0 data inputs ; 1                           ;
+;         1 data inputs ; 7                           ;
+;         2 data inputs ; 8                           ;
+;         3 data inputs ; 40                          ;
+;         4 data inputs ; 127                         ;
+;                       ;                             ;
+; Max LUT depth         ; 19.00                       ;
+; Average LUT depth     ; 9.65                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:00     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 20.1.1 Build 720 11/11/2020 SJ Lite Edition
+    Info: Processing started: Fri Dec 19 00:45:08 2025
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off TLAB3 -c TLAB3
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info (12021): Found 2 design units, including 1 entities, in source file TLAB3.vhd
+    Info (12022): Found design unit 1: TLAB3-structural File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 20
+    Info (12023): Found entity 1: TLAB3 File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file ROM.vhd
+    Info (12022): Found design unit 1: ax_plus_b_ROM-logicFunction File: /home/falmeida/ISEL/TLAB3/ROM.vhd Line: 11
+    Info (12023): Found entity 1: ax_plus_b_ROM File: /home/falmeida/ISEL/TLAB3/ROM.vhd Line: 4
+Warning (12019): Can't analyze file -- file SUM.vhd is missing
+Info (12021): Found 2 design units, including 1 entities, in source file AU_Module.vhd
+    Info (12022): Found design unit 1: AU_Module-LogicFunction File: /home/falmeida/ISEL/TLAB3/AU_Module.vhd Line: 16
+    Info (12023): Found entity 1: AU_Module File: /home/falmeida/ISEL/TLAB3/AU_Module.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file FFD.vhd
+    Info (12022): Found design unit 1: FFD-logicFunction File: /home/falmeida/ISEL/TLAB3/FFD.vhd Line: 14
+    Info (12023): Found entity 1: FFD File: /home/falmeida/ISEL/TLAB3/FFD.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file REG.vhd
+    Info (12022): Found design unit 1: REG-structural File: /home/falmeida/ISEL/TLAB3/REG.vhd Line: 12
+    Info (12023): Found entity 1: REG File: /home/falmeida/ISEL/TLAB3/REG.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file Yor0.vhd
+    Info (12022): Found design unit 1: Yor0-LogicFunction File: /home/falmeida/ISEL/TLAB3/Yor0.vhd Line: 12
+    Info (12023): Found entity 1: Yor0 File: /home/falmeida/ISEL/TLAB3/Yor0.vhd Line: 4
+Warning (12090): Entity "MUX" obtained from "MUX.vhd" instead of from Quartus Prime megafunction library File: /home/falmeida/ISEL/TLAB3/MUX.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file MUX.vhd
+    Info (12022): Found design unit 1: MUX-LogicFunction File: /home/falmeida/ISEL/TLAB3/MUX.vhd Line: 13
+    Info (12023): Found entity 1: MUX File: /home/falmeida/ISEL/TLAB3/MUX.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file XIorZ.vhd
+    Info (12022): Found design unit 1: XIorZ-structural File: /home/falmeida/ISEL/TLAB3/XIorZ.vhd Line: 13
+    Info (12023): Found entity 1: XIorZ File: /home/falmeida/ISEL/TLAB3/XIorZ.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file Control.vhd
+    Info (12022): Found design unit 1: Control-LogicFunction File: /home/falmeida/ISEL/TLAB3/Control.vhd Line: 16
+    Info (12023): Found entity 1: Control File: /home/falmeida/ISEL/TLAB3/Control.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file Calculator.vhd
+    Info (12022): Found design unit 1: Calculator-LogicFunction File: /home/falmeida/ISEL/TLAB3/Calculator.vhd Line: 16
+    Info (12023): Found entity 1: Calculator File: /home/falmeida/ISEL/TLAB3/Calculator.vhd Line: 4
+Info (12021): Found 2 design units, including 1 entities, in source file CLKDIV.vhd
+    Info (12022): Found design unit 1: CLKDIV-bhv File: /home/falmeida/ISEL/TLAB3/CLKDIV.vhd Line: 11
+    Info (12023): Found entity 1: CLKDIV File: /home/falmeida/ISEL/TLAB3/CLKDIV.vhd Line: 5
+Info (12021): Found 2 design units, including 1 entities, in source file Control_ROM.vhd
+    Info (12022): Found design unit 1: control_ROM-logicFunction File: /home/falmeida/ISEL/TLAB3/Control_ROM.vhd Line: 11
+    Info (12023): Found entity 1: Control_ROM File: /home/falmeida/ISEL/TLAB3/Control_ROM.vhd Line: 4
+Info (12127): Elaborating entity "TLAB3" for the top level hierarchy
+Info (12128): Elaborating entity "CLKDIV" for hierarchy "CLKDIV:u1_clkdiv" File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 65
+Warning (12125): Using design file MultipleSum.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info (12022): Found design unit 1: MultipleSum-LogicFunction File: /home/falmeida/ISEL/TLAB3/MultipleSum.vhd Line: 16
+    Info (12023): Found entity 1: MultipleSum File: /home/falmeida/ISEL/TLAB3/MultipleSum.vhd Line: 4
+Info (12128): Elaborating entity "MultipleSum" for hierarchy "MultipleSum:u1_multipleSum" File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 71
+Info (12128): Elaborating entity "Control" for hierarchy "MultipleSum:u1_multipleSum|Control:u1_control" File: /home/falmeida/ISEL/TLAB3/MultipleSum.vhd Line: 44
+Info (12128): Elaborating entity "Control_ROM" for hierarchy "MultipleSum:u1_multipleSum|Control:u1_control|Control_ROM:u1_Control_ROM" File: /home/falmeida/ISEL/TLAB3/Control.vhd Line: 45
+Info (12128): Elaborating entity "FFD" for hierarchy "MultipleSum:u1_multipleSum|Control:u1_control|FFD:u_state_ff0" File: /home/falmeida/ISEL/TLAB3/Control.vhd Line: 61
+Info (12128): Elaborating entity "Calculator" for hierarchy "MultipleSum:u1_multipleSum|Calculator:u1_calculator" File: /home/falmeida/ISEL/TLAB3/MultipleSum.vhd Line: 55
+Info (12128): Elaborating entity "ax_plus_b_ROM" for hierarchy "MultipleSum:u1_multipleSum|Calculator:u1_calculator|ax_plus_b_ROM:u1_rom" File: /home/falmeida/ISEL/TLAB3/Calculator.vhd Line: 63
+Warning (12125): Using design file Adder.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info (12022): Found design unit 1: Adder-structural File: /home/falmeida/ISEL/TLAB3/Adder.vhd Line: 13
+    Info (12023): Found entity 1: Adder File: /home/falmeida/ISEL/TLAB3/Adder.vhd Line: 4
+Info (12128): Elaborating entity "Adder" for hierarchy "MultipleSum:u1_multipleSum|Calculator:u1_calculator|Adder:u1_adder" File: /home/falmeida/ISEL/TLAB3/Calculator.vhd Line: 69
+Warning (10036): Verilog HDL or VHDL warning at Adder.vhd(27): object "sig_cbo" assigned a value but never read File: /home/falmeida/ISEL/TLAB3/Adder.vhd Line: 27
+Info (12128): Elaborating entity "AU_Module" for hierarchy "MultipleSum:u1_multipleSum|Calculator:u1_calculator|Adder:u1_adder|AU_Module:U1_AU_Module" File: /home/falmeida/ISEL/TLAB3/Adder.vhd Line: 30
+Info (12128): Elaborating entity "REG" for hierarchy "MultipleSum:u1_multipleSum|Calculator:u1_calculator|REG:u1_reg" File: /home/falmeida/ISEL/TLAB3/Calculator.vhd Line: 77
+Info (12128): Elaborating entity "MUX" for hierarchy "MultipleSum:u1_multipleSum|Calculator:u1_calculator|MUX:u1_mux" File: /home/falmeida/ISEL/TLAB3/Calculator.vhd Line: 88
+Warning (12125): Using design file bin2dec.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info (12022): Found design unit 1: bin2dec-rtl File: /home/falmeida/ISEL/TLAB3/bin2dec.vhd Line: 14
+    Info (12023): Found entity 1: bin2dec File: /home/falmeida/ISEL/TLAB3/bin2dec.vhd Line: 5
+Info (12128): Elaborating entity "bin2dec" for hierarchy "bin2dec:u1_bin2dec" File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 82
+Warning (12125): Using design file int7seg.vhd, which is not specified as a design file for the current project, but contains definitions for 2 design units and 1 entities in project
+    Info (12022): Found design unit 1: int7seg-logicFunction File: /home/falmeida/ISEL/TLAB3/int7seg.vhd Line: 10
+    Info (12023): Found entity 1: int7seg File: /home/falmeida/ISEL/TLAB3/int7seg.vhd Line: 4
+Info (12128): Elaborating entity "int7seg" for hierarchy "int7seg:u1_seg0" File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 88
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "HEX0[7]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 13
+    Warning (13410): Pin "HEX1[7]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 14
+    Warning (13410): Pin "HEX2[7]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 15
+    Warning (13410): Pin "HEX3[0]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[1]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[2]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[3]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[4]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[5]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[6]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+    Warning (13410): Pin "HEX3[7]" is stuck at VCC File: /home/falmeida/ISEL/TLAB3/TLAB3.vhd Line: 16
+Info (286030): Timing-Driven Synthesis is running
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (21057): Implemented 263 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 10 input pins
+    Info (21059): Implemented 43 output pins
+    Info (21061): Implemented 210 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 20 warnings
+    Info: Peak virtual memory: 499 megabytes
+    Info: Processing ended: Fri Dec 19 00:45:12 2025
+    Info: Elapsed time: 00:00:04
+    Info: Total CPU time (on all processors): 00:00:14
+
+

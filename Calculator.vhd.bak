@@ -1,0 +1,123 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY Calculator IS
+	PORT(
+		clk   : IN std_logic;
+		xi    : IN std_logic_vector(5 downto 0);
+		step  : IN std_logic;
+		start : IN std_logic;
+		sum   : OUT std_logic_vector(9 downto 0);
+		ov    : OUT std_logic;
+	);
+END Calculator;
+
+ARCHITECTURE LogicFunction OF CONTROL IS
+
+
+COMPONENT Control
+	PORT(
+		Start, Step: IN std_logic;
+		Reset, Opau, Enable: OUT std_logic
+	);
+END COMPONENT;
+
+COMPONENT ax_plus_b_ROM
+	PORT(
+		address : IN std_logic_vector(5 downto 0);
+		data    : OUT std_logic_vector(9 downto 0)
+	);
+END COMPONENT;
+
+COMPONENT Adder
+	PORT(
+		X  : IN std_logic_vector(9 downto 0);
+		Y  : IN std_logic_vector(9 downto 0);
+		R  : OUT std_logic_vector(9 downto 0);
+		OV : OUT std_logic
+	);
+END COMPONENT;
+
+COMPONENT REG
+	PORT(
+		CLK   : IN std_logic;
+		RESET : IN std_logic;
+		ENABLE: IN std_logic;
+		D     : IN std_logic_vector(9 downto 0);
+		Q     : OUT std_logic_vector(9 downto 0)
+	);
+END COMPONENT;
+
+COMPONENT MUX
+	PORT(
+		A   : IN std_logic_vector(9 downto 0);
+		B   : IN std_logic_vector(9 downto 0);
+		OPc : IN std_logic;
+		Y   : OUT std_logic_vector(9 downto 0)
+	);
+END COMPONENT;
+
+COMPONENT bin2dec
+	generic(
+		n        : natural := 10;
+		ndigits : natural := 3
+	);
+	port(
+		bin : IN std_logic_vector(n-1 downto 0);
+		dec : OUT std_logic_vector(ndigits*4-1 downto 0)
+	);
+END COMPONENT;
+
+signal sig_xi_valid        : std_logic_vector(5 downto 0);
+signal sig_term_value      : std_logic_vector(9 downto 0);
+signal sig_sum_reg         : std_logic_vector(9 downto 0);
+signal sig_sum_next        : std_logic_vector(9 downto 0);
+signal sig_reset				: std_logic;
+signal sig_enable				: std_logic;
+signal sig_opau				: std_logic;
+
+BEGIN
+
+	u1_control: Control
+		PORT MAP(
+			Start => Start,
+			Step => Step,
+			Reset => sig_reset,
+			Enable => sig_enable,
+			Opau => sig_opau
+		);
+
+	u1_rom : ax_plus_b_ROM
+		PORT MAP(
+			address => xi,
+			data    => sig_term_value
+		);
+
+	u1_adder : Adder
+		PORT MAP(
+			X  => sig_term_value,
+			Y  => sig_sum_reg,
+			R  => sig_sum_next,
+			OV => ov
+		);
+
+	u1_reg : REG
+		PORT MAP(
+			CLK   => clk,
+			RESET => sig_reset,
+			ENABLE => sig_enable,
+			D     => sig_sum_next,
+			Q     => sig_sum_reg
+		);
+
+	u1_mux : MUX
+		PORT MAP(
+			A   => sig_sum_reg,
+			B   => sig_term_value,
+			OPc => sig_opau,
+			Y   => sig_display_bin
+		);
+
+	sum <= sig_sum_reg;
+
+END LogicFunction;

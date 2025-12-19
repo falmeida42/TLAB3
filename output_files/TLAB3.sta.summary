@@ -1,0 +1,101 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'MCLK'
+Slack : -3.463
+TNS   : -50.314
+
+Type  : Slow 1200mV 85C Model Setup 'CLKDIV:u1_clkdiv|tmp'
+Slack : -2.355
+TNS   : -18.943
+
+Type  : Slow 1200mV 85C Model Hold 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.315
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'MCLK'
+Slack : 0.553
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'CLKDIV:u1_clkdiv|tmp'
+Slack : -0.301
+TNS   : -2.797
+
+Type  : Slow 1200mV 85C Model Removal 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.608
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'MCLK'
+Slack : -3.000
+TNS   : -43.326
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'CLKDIV:u1_clkdiv|tmp'
+Slack : -1.222
+TNS   : -20.774
+
+Type  : Slow 1200mV 0C Model Setup 'MCLK'
+Slack : -3.106
+TNS   : -42.731
+
+Type  : Slow 1200mV 0C Model Setup 'CLKDIV:u1_clkdiv|tmp'
+Slack : -2.055
+TNS   : -15.762
+
+Type  : Slow 1200mV 0C Model Hold 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.286
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'MCLK'
+Slack : 0.507
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'CLKDIV:u1_clkdiv|tmp'
+Slack : -0.191
+TNS   : -1.719
+
+Type  : Slow 1200mV 0C Model Removal 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.569
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'MCLK'
+Slack : -3.000
+TNS   : -43.326
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'CLKDIV:u1_clkdiv|tmp'
+Slack : -1.222
+TNS   : -20.774
+
+Type  : Fast 1200mV 0C Model Setup 'MCLK'
+Slack : -1.236
+TNS   : -8.597
+
+Type  : Fast 1200mV 0C Model Setup 'CLKDIV:u1_clkdiv|tmp'
+Slack : -0.575
+TNS   : -2.800
+
+Type  : Fast 1200mV 0C Model Hold 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.145
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'MCLK'
+Slack : 0.249
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.372
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'CLKDIV:u1_clkdiv|tmp'
+Slack : 0.282
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'MCLK'
+Slack : -3.000
+TNS   : -37.115
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'CLKDIV:u1_clkdiv|tmp'
+Slack : -1.000
+TNS   : -17.000
+
+------------------------------------------------------------

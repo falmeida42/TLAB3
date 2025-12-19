@@ -1,0 +1,630 @@
+m255
+K4
+z2
+!s11e vcom 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/falmeida/ISEL/TLAB3/simulation/modelsim
+Eadder
+Z1 w1765661767
+Z2 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z3 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 11
+R0
+Z4 8/home/falmeida/ISEL/TLAB3/Adder.vhd
+Z5 F/home/falmeida/ISEL/TLAB3/Adder.vhd
+l0
+L4 1
+VzSh<R>k4=Y?bJi`HA_d9>1
+!s100 USHjjDnm=<f27TNYh3??03
+Z6 OV;C;2020.1;71
+31
+Z7 !s110 1766105416
+!i10b 1
+Z8 !s108 1766105416.000000
+Z9 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/Adder.vhd|
+Z10 !s107 /home/falmeida/ISEL/TLAB3/Adder.vhd|
+!i113 1
+Z11 o-93 -work work
+Z12 tExplicit 1 CvgOpt 0
+Astructural
+R2
+R3
+DEx4 work 5 adder 0 22 zSh<R>k4=Y?bJi`HA_d9>1
+!i122 11
+l29
+L13 29
+Vo_IzzWOXQ:a_^C^7SGcYh1
+!s100 ?id;F5KUK?B^@HbVb8jMi3
+R6
+31
+R7
+!i10b 1
+R8
+R9
+R10
+!i113 1
+R11
+R12
+Eau_module
+Z13 w1765622094
+R2
+R3
+!i122 2
+R0
+Z14 8/home/falmeida/ISEL/TLAB3/AU_Module.vhd
+Z15 F/home/falmeida/ISEL/TLAB3/AU_Module.vhd
+l0
+L4 1
+VEzoAkii0EVdd3EcZJbdbS0
+!s100 cjFQUV2?g8dCd]EKCHBUZ0
+R6
+31
+R7
+!i10b 1
+R8
+Z16 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/AU_Module.vhd|
+Z17 !s107 /home/falmeida/ISEL/TLAB3/AU_Module.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 9 au_module 0 22 EzoAkii0EVdd3EcZJbdbS0
+!i122 2
+l21
+L16 52
+Voa1KTZdddU;F9E628Q;Wk0
+!s100 G6Gz5L>Ue05IPc[3oPz:]2
+R6
+31
+R7
+!i10b 1
+R8
+R16
+R17
+!i113 1
+R11
+R12
+Eax_plus_b_rom
+Z18 w1765651257
+R2
+R3
+!i122 1
+R0
+Z19 8/home/falmeida/ISEL/TLAB3/ROM.vhd
+Z20 F/home/falmeida/ISEL/TLAB3/ROM.vhd
+l0
+L4 1
+V^af[LUTd6iJi_<HViLJ3a0
+!s100 1i[MO^^6@a;Q=g;Nf?ibf3
+R6
+31
+R7
+!i10b 1
+R8
+Z21 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/ROM.vhd|
+Z22 !s107 /home/falmeida/ISEL/TLAB3/ROM.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 13 ax_plus_b_rom 0 22 ^af[LUTd6iJi_<HViLJ3a0
+!i122 1
+l12
+L11 71
+VbF>4O8MY5^K64=iJRP7TV2
+!s100 Oz7FXY_9i85oBB7jD1:o63
+R6
+31
+R7
+!i10b 1
+R8
+R21
+R22
+!i113 1
+R11
+R12
+Ebin2dec
+Z23 w1766090023
+Z24 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+R2
+R3
+!i122 12
+R0
+Z25 8/home/falmeida/ISEL/TLAB3/bin2dec.vhd
+Z26 F/home/falmeida/ISEL/TLAB3/bin2dec.vhd
+l0
+L5 1
+Vez5Zega];lG]>bkWdVTz>0
+!s100 jcmeeaM_V<ik;5:g16fT42
+R6
+31
+R7
+!i10b 1
+R8
+Z27 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/bin2dec.vhd|
+Z28 !s107 /home/falmeida/ISEL/TLAB3/bin2dec.vhd|
+!i113 1
+R11
+R12
+Artl
+R24
+R2
+R3
+DEx4 work 7 bin2dec 0 22 ez5Zega];lG]>bkWdVTz>0
+!i122 12
+l15
+L14 26
+V?b12V@;2DlW2O4R>cLYnn2
+!s100 k;ZiWKzP@?zJ[[ikgf[1J3
+R6
+31
+R7
+!i10b 1
+R8
+R27
+R28
+!i113 1
+R11
+R12
+Ecalculator
+Z29 w1765999431
+R2
+R3
+!i122 7
+R0
+Z30 8/home/falmeida/ISEL/TLAB3/Calculator.vhd
+Z31 F/home/falmeida/ISEL/TLAB3/Calculator.vhd
+l0
+L4 1
+VB1Y[zl`3[izaLR`dTHlYA0
+!s100 5_GYnTifcc>0_PI_WGgoO1
+R6
+31
+R7
+!i10b 1
+R8
+Z32 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/Calculator.vhd|
+Z33 !s107 /home/falmeida/ISEL/TLAB3/Calculator.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 10 calculator 0 22 B1Y[zl`3[izaLR`dTHlYA0
+!i122 7
+l61
+L16 81
+VEScQkBQAb78nR`20XWko_2
+!s100 mUJAZ2GaQB^>ND:BU08Xk0
+R6
+31
+R7
+!i10b 1
+R8
+R32
+R33
+!i113 1
+R11
+R12
+Eclkdiv
+Z34 w1766084669
+R24
+R2
+R3
+!i122 8
+R0
+Z35 8/home/falmeida/ISEL/TLAB3/CLKDIV.vhd
+Z36 F/home/falmeida/ISEL/TLAB3/CLKDIV.vhd
+l0
+L5 1
+VZ=f7g^c?a5zF`2O:4UlYN0
+!s100 `V>M>?BkYR7zEBSMA5V8A0
+R6
+31
+R7
+!i10b 1
+R8
+Z37 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/CLKDIV.vhd|
+Z38 !s107 /home/falmeida/ISEL/TLAB3/CLKDIV.vhd|
+!i113 1
+R11
+R12
+Abhv
+R24
+R2
+R3
+DEx4 work 6 clkdiv 0 22 Z=f7g^c?a5zF`2O:4UlYN0
+!i122 8
+l16
+L11 22
+VgbaYXVPKT2[U5kSbZMFS63
+!s100 <1TaS59>[IjzZo4K_;_?R1
+R6
+31
+R7
+!i10b 1
+R8
+R37
+R38
+!i113 1
+R11
+R12
+Econtrol
+Z39 w1766104756
+R2
+R3
+!i122 6
+R0
+Z40 8/home/falmeida/ISEL/TLAB3/Control.vhd
+Z41 F/home/falmeida/ISEL/TLAB3/Control.vhd
+l0
+L4 1
+VVE0DYPIEGCcZ:R0^DbYJ@0
+!s100 ZHn<afF4mdSR^Mjf_IjYj0
+R6
+31
+R7
+!i10b 1
+R8
+Z42 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/Control.vhd|
+Z43 !s107 /home/falmeida/ISEL/TLAB3/Control.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 7 control 0 22 VE0DYPIEGCcZ:R0^DbYJ@0
+!i122 6
+l43
+L16 107
+Vj8fWed6ST9K>BI<24SUA33
+!s100 ESzda1CFE::3;j5cKfXg<3
+R6
+31
+R7
+!i10b 1
+R8
+R42
+R43
+!i113 1
+R11
+R12
+Econtrol_rom
+Z44 w1766098349
+R2
+R3
+!i122 9
+R0
+Z45 8/home/falmeida/ISEL/TLAB3/Control_ROM.vhd
+Z46 F/home/falmeida/ISEL/TLAB3/Control_ROM.vhd
+l0
+L4 1
+Von1f7KX=BY7gWWgc`fX@[0
+!s100 MoB[JInY^kPm3Kf[V;DTM1
+R6
+31
+R7
+!i10b 1
+R8
+Z47 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/Control_ROM.vhd|
+Z48 !s107 /home/falmeida/ISEL/TLAB3/Control_ROM.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 11 control_rom 0 22 on1f7KX=BY7gWWgc`fX@[0
+!i122 9
+l12
+L11 23
+V7`iED@S6P?Dz;jj2FG:dP3
+!s100 `<H7?gNCmY_ojaB=z``993
+R6
+31
+R7
+!i10b 1
+R8
+R47
+R48
+!i113 1
+R11
+R12
+Effd
+Z49 w1765656380
+R2
+R3
+!i122 3
+R0
+Z50 8/home/falmeida/ISEL/TLAB3/FFD.vhd
+Z51 F/home/falmeida/ISEL/TLAB3/FFD.vhd
+l0
+L4 1
+VlLnJhUY99`]7^:0M0ZT@z3
+!s100 7zIA7N0c8k?G4DH:]Q7>;3
+R6
+31
+R7
+!i10b 1
+R8
+Z52 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/FFD.vhd|
+Z53 !s107 /home/falmeida/ISEL/TLAB3/FFD.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 3 ffd 0 22 lLnJhUY99`]7^:0M0ZT@z3
+!i122 3
+l16
+L14 9
+VXLGJhA0YLNkWk3eiz=LFX0
+!s100 EbhLHDh93W5h:OfQP8>M81
+R6
+31
+R7
+!i10b 1
+R8
+R52
+R53
+!i113 1
+R11
+R12
+Eint7seg
+Z54 w1759169990
+R2
+R3
+!i122 13
+R0
+Z55 8/home/falmeida/ISEL/TLAB3/int7seg.vhd
+Z56 F/home/falmeida/ISEL/TLAB3/int7seg.vhd
+l0
+L4 1
+VJg9:^[`Fz[^9g0DaDUB<d1
+!s100 `Pjz7i?]GB<AdE:ElX6_Q1
+R6
+31
+R7
+!i10b 1
+R8
+Z57 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/int7seg.vhd|
+Z58 !s107 /home/falmeida/ISEL/TLAB3/int7seg.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 7 int7seg 0 22 Jg9:^[`Fz[^9g0DaDUB<d1
+!i122 13
+l14
+L10 24
+VS]9RJHl;hU4Q<d<6=C[@T3
+!s100 KEUKOXjNl`R8_]>;Y3m<42
+R6
+31
+R7
+!i10b 1
+R8
+R57
+R58
+!i113 1
+R11
+R12
+Emultiplesum
+Z59 w1766105106
+R2
+R3
+!i122 10
+R0
+Z60 8/home/falmeida/ISEL/TLAB3/MultipleSum.vhd
+Z61 F/home/falmeida/ISEL/TLAB3/MultipleSum.vhd
+l0
+L4 1
+VaCgk<P_z8jROG7U141c:H1
+!s100 [bGKR7UoYbTnm9Odgdj[Z1
+R6
+31
+R7
+!i10b 1
+R8
+Z62 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/MultipleSum.vhd|
+Z63 !s107 /home/falmeida/ISEL/TLAB3/MultipleSum.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 11 multiplesum 0 22 aCgk<P_z8jROG7U141c:H1
+!i122 10
+l42
+L16 51
+VX1lgO390J^?hHdbZB?SdI3
+!s100 jGhLgXN3d`K;3_=VBCfBY3
+R6
+31
+R7
+!i10b 1
+R8
+R62
+R63
+!i113 1
+R11
+R12
+Emux
+Z64 w1765911355
+R2
+R3
+!i122 5
+R0
+Z65 8/home/falmeida/ISEL/TLAB3/MUX.vhd
+Z66 F/home/falmeida/ISEL/TLAB3/MUX.vhd
+l0
+L4 1
+VzVo^1T=7Q^jY??S4nk`MB1
+!s100 m:K461jS=c=im<o;V5?YS2
+R6
+31
+R7
+!i10b 1
+R8
+Z67 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/MUX.vhd|
+Z68 !s107 /home/falmeida/ISEL/TLAB3/MUX.vhd|
+!i113 1
+R11
+R12
+Alogicfunction
+R2
+R3
+DEx4 work 3 mux 0 22 zVo^1T=7Q^jY??S4nk`MB1
+!i122 5
+l14
+L13 13
+VNaHWa6bW?cc0Q5:lO>E3h2
+!s100 bng^K2LcU?jjfIXzK0TRL3
+R6
+31
+R7
+!i10b 1
+R8
+R67
+R68
+!i113 1
+R11
+R12
+Ereg
+Z69 w1766016153
+R2
+R3
+!i122 4
+R0
+Z70 8/home/falmeida/ISEL/TLAB3/REG.vhd
+Z71 F/home/falmeida/ISEL/TLAB3/REG.vhd
+l0
+L4 1
+VO_?j:7o]<e]gK_08EoU]L0
+!s100 EYAAW`a2VCjedhU<93U3P2
+R6
+31
+R7
+!i10b 1
+R8
+Z72 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/REG.vhd|
+Z73 !s107 /home/falmeida/ISEL/TLAB3/REG.vhd|
+!i113 1
+R11
+R12
+Astructural
+R2
+R3
+DEx4 work 3 reg 0 22 O_?j:7o]<e]gK_08EoU]L0
+!i122 4
+l23
+L12 124
+V@Ejbb3`GW1DLXSmJ9h01V3
+!s100 @H4@g5Z;Zj]Q`]VlN@7f10
+R6
+31
+R7
+!i10b 1
+R8
+R72
+R73
+!i113 1
+R11
+R12
+Etlab3
+Z74 w1766090450
+R2
+R3
+!i122 0
+R0
+Z75 8/home/falmeida/ISEL/TLAB3/TLAB3.vhd
+Z76 F/home/falmeida/ISEL/TLAB3/TLAB3.vhd
+l0
+L4 1
+V2NejDS:2cmeOeze?V0?1o3
+!s100 SA:=aRefPm@P6`LX<[nCz0
+R6
+31
+R7
+!i10b 1
+R8
+Z77 !s90 -reportprogress|300|-93|-work|work|/home/falmeida/ISEL/TLAB3/TLAB3.vhd|
+Z78 !s107 /home/falmeida/ISEL/TLAB3/TLAB3.vhd|
+!i113 1
+R11
+R12
+Astructural
+R2
+R3
+DEx4 work 5 tlab3 0 22 2NejDS:2cmeOeze?V0?1o3
+!i122 0
+l63
+L20 89
+V<Vg]I]II]_8[[R0684aa[3
+!s100 [UZ;4<0;OmbBakFl[;hEU3
+R6
+31
+R7
+!i10b 1
+R8
+R77
+R78
+!i113 1
+R11
+R12
+Etlab3_tb
+Z79 w1765911838
+R2
+R3
+!i122 14
+R0
+Z80 8/home/falmeida/Downloads/TLAB3_tb.vhd
+Z81 F/home/falmeida/Downloads/TLAB3_tb.vhd
+l0
+L4 1
+VclXK]i_>mU4EX`gHlLiNl0
+!s100 ?RzInnLORBF6gzF=:XJ1g2
+R6
+32
+Z82 !s110 1766105489
+!i10b 1
+Z83 !s108 1766105489.000000
+Z84 !s90 -reportprogress|300|-work|work|/home/falmeida/Downloads/TLAB3_tb.vhd|
+!s107 /home/falmeida/Downloads/TLAB3_tb.vhd|
+!i113 1
+Z85 o-work work
+R12
+Atlab3_tb_arch
+R2
+R3
+DEx4 work 8 tlab3_tb 0 22 clXK]i_>mU4EX`gHlLiNl0
+!i122 14
+l35
+L7 107
+V7Hk9j8SR^EIf8R9`Q?hLT2
+!s100 n4A8nYB?nDJjMfzMOcl6^3
+R6
+32
+R82
+!i10b 1
+R83
+R84
+Z86 !s107 /home/falmeida/Downloads/TLAB3_tb.vhd|
+!i113 1
+R85
+R12

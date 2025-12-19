@@ -1,0 +1,34 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY XIorZ IS
+	PORT(
+		Xi: IN std_logic_vector(9 downto 0);
+		Start, Step: IN std;
+		R: OUT std_logic_vector(9 downto 0);
+		RESET: OUT std_logic
+	);
+END Adder;
+
+ARCHITECTURE structural OF Adder IS
+
+COMPONENT Yor0
+	PORT(
+	Y: IN std_logic_vector(9 downto 0);
+	OPa: IN std_logic;
+	Yor0: OUT std_logic_vector(9 downto 0)
+	);
+END COMPONENT;
+
+signal sig_cbo: std_logic;
+
+BEGIN
+	Yor0: Yor0
+		PORT MAP(
+			Y => Xi,
+			OPa => Start AND Step,
+			R => R
+		);
+	
+	RESET <= Start AND (NOT Step);
+END structural;

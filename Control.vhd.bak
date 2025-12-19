@@ -1,0 +1,13 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY CONTROL IS
+	PORT(
+		Start, Step: IN std_logic;
+		Reset, Opau, Enable: OUT std_logic;
+	);
+END CONTROL;
+
+ARCHITECTURE LogicFunction OF CONTROL IS
+BEGIN
+END LogicFunction;
